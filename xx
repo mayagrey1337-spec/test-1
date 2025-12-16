@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMPULSE - Luxury Fashion</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <p>Complimentary Shipping on Orders Over $500 · New Season Arrivals Now Live · Exclusive Members: Early Access to Sale</p>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <a href="#">New Arrivals</a>
+      <a href="#">Women</a>
+      <a href="#">Men</a>
+      <a href="#">Accessories</a>
+      <a href="#">Sale</a>
+    </nav>
+    <a href="/" class="logo">IMPULSE</a>
+    <div class="header-icons">
+      <button>Search</button>
+      <button>Account</button>
+      <button>Cart (2)</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="hero-image.jpg" alt="Hero">
+    <div class="hero-content">
+      <span>Autumn/Winter 2024</span>
+      <h1>The Art of<br>Timeless Elegance</h1>
+      <p>Discover our curated collection of luxury pieces.</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn-primary">Shop Collection</a>
+        <a href="#" class="btn-secondary">View Lookbook</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Collection -->
+  <section class="featured">
+    <h2>Featured Pieces</h2>
+    <div class="product-grid">
+      <article class="product-card">
+        <img src="product-1.jpg" alt="Cashmere Overcoat">
+        <span class="badge">New</span>
+        <h3>Cashmere Overcoat</h3>
+        <p>Outerwear</p>
+        <p class="price">$1,290</p>
+      </article>
+      <!-- Repeat for other products -->
+    </div>
+  </section>
+<!-- Promo Section -->
+  <section class="promo">
+    <img src="promo-accessories.jpg" alt="Accessories">
+    <div class="promo-content">
+      <span>New Season</span>
+      <h2>The Art of Accessories</h2>
+      <p>Elevate every ensemble with our curated collection.</p>
+      <a href="#" class="btn-primary">Shop Accessories</a>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <h2>Join the Inner Circle</h2>
+    <p>Subscribe for exclusive access and updates.</p>
+    <form>
+      <input type="email" placeholder="Enter your email">
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="brand">
+        <h3>IMPULSE</h3>
+        <p>Curating timeless luxury since 2024.</p>
+      </div>
+      <nav><!-- Shop links --></nav>
+      <nav><!-- Help links --></nav>
+      <nav><!-- About links --></nav>
+    </div>
+    <p>&copy; 2024 IMPULSE. All rights reserved.</p>
+  </footer>
+</body>
+</html>
